@@ -71,3 +71,5 @@ This repo includes [`metadata.json`](metadata.json) and [`logo.png`](logo.png) f
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+> gold on black. sting once.

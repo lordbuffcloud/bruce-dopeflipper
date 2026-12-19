@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# scripts/generate_logo.py: Logo generation script
+# gold on black. sting once.
+
 """Regenerate Bruce App Store logo.png (128x128). Run from repo root."""
 
 from pathlib import Path
