@@ -1,3 +1,8 @@
+/* ⬡ CK42X · ck42x.com
+ * dopeflipper.js: Flipper zero / Bruce application script
+ * gold on black. sting once.
+ */
+
 // DopeFlipper for Bruce (T-Embed CC1101) v1.0.3
 // CK42X DopeWars port - sync stats.ck42x to ck42x.com/dopeflipper (manual paste / WebUI)
 // Controls: encoder rotate = PREV/NEXT, encoder press = SEL, side button = ESC
